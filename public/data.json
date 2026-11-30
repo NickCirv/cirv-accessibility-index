@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "mode": "named",
-  "count": 45,
+  "count": 36,
   "license": "CC-BY-4.0",
-  "cite": "Cirv Accessibility Index (Cirvgreen), https://index.cirvgreen.com, accessed 2026-11-23",
+  "cite": "Cirv Accessibility Index (Cirvgreen), https://index.cirvgreen.com, accessed 2026-11-30",
   "source": "https://index.cirvgreen.com",
   "sites": [
     {
@@ -15,7 +15,7 @@
       "passes": 5,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1795455213184
+      "scanned_at": 1796063708177
     },
     {
       "domain": "bangerhead.com",
@@ -26,18 +26,7 @@
       "passes": 5,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1795455232236
-    },
-    {
-      "domain": "ellos.se",
-      "status": "ok",
-      "score": 100,
-      "grade": "A",
-      "fails": 0,
-      "passes": 5,
-      "top_issue": null,
-      "error_code": null,
-      "scanned_at": 1795455230942
+      "scanned_at": 1796063717163
     },
     {
       "domain": "privalia.com",
@@ -48,18 +37,7 @@
       "passes": 5,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1795455227774
-    },
-    {
-      "domain": "smallable.com",
-      "status": "ok",
-      "score": 100,
-      "grade": "A",
-      "fails": 0,
-      "passes": 5,
-      "top_issue": null,
-      "error_code": null,
-      "scanned_at": 1795455219337
+      "scanned_at": 1796063715221
     },
     {
       "domain": "spartoo.com",
@@ -70,7 +48,7 @@
       "passes": 5,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1795455216598
+      "scanned_at": 1796063710025
     },
     {
       "domain": "yoox.com",
@@ -81,7 +59,7 @@
       "passes": 5,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1795455226401
+      "scanned_at": 1796063713403
     },
     {
       "domain": "baur.de",
@@ -92,7 +70,29 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455208580
+      "scanned_at": 1796063705744
+    },
+    {
+      "domain": "eataly.com",
+      "status": "ok",
+      "score": 80,
+      "grade": "B",
+      "fails": 1,
+      "passes": 4,
+      "top_issue": "Heading Hierarchy",
+      "error_code": null,
+      "scanned_at": 1796063713952
+    },
+    {
+      "domain": "ellos.se",
+      "status": "ok",
+      "score": 80,
+      "grade": "B",
+      "fails": 1,
+      "passes": 4,
+      "top_issue": "Heading Hierarchy",
+      "error_code": null,
+      "scanned_at": 1796063716412
     },
     {
       "domain": "gymshark.com",
@@ -103,7 +103,7 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455232725
+      "scanned_at": 1796063717336
     },
     {
       "domain": "juniqe.com",
@@ -114,7 +114,7 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455216128
+      "scanned_at": 1796063708958
     },
     {
       "domain": "manufactum.de",
@@ -125,7 +125,7 @@
       "passes": 4,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455212697
+      "scanned_at": 1796063707009
     },
     {
       "domain": "royaldesign.com",
@@ -136,7 +136,7 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455231750
+      "scanned_at": 1796063716660
     },
     {
       "domain": "simonlevelt.nl",
@@ -147,7 +147,7 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455224939
+      "scanned_at": 1796063713403
     },
     {
       "domain": "breuninger.com",
@@ -158,7 +158,7 @@
       "passes": 4,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455212204
+      "scanned_at": 1796063706965
     },
     {
       "domain": "aboutyou.de",
@@ -169,7 +169,7 @@
       "passes": 3,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455233798
+      "scanned_at": 1796063718190
     },
     {
       "domain": "fahrrad.de",
@@ -180,7 +180,7 @@
       "passes": 3,
       "top_issue": "Alt Text",
       "error_code": null,
-      "scanned_at": 1795455212188
+      "scanned_at": 1796063706923
     },
     {
       "domain": "lookfantastic.com",
@@ -191,7 +191,7 @@
       "passes": 3,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455232387
+      "scanned_at": 1796063717206
     },
     {
       "domain": "na-kd.com",
@@ -202,7 +202,7 @@
       "passes": 3,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455231182
+      "scanned_at": 1796063716493
     },
     {
       "domain": "zalando.de",
@@ -213,7 +213,7 @@
       "passes": 3,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455233673
+      "scanned_at": 1796063717949
     },
     {
       "domain": "home24.de",
@@ -224,7 +224,7 @@
       "passes": 4,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455210947
+      "scanned_at": 1796063706761
     },
     {
       "domain": "answear.com",
@@ -235,18 +235,7 @@
       "passes": 4,
       "top_issue": "Heading Hierarchy",
       "error_code": null,
-      "scanned_at": 1795455229894
-    },
-    {
-      "domain": "avocadostore.de",
-      "status": "ok",
-      "score": 50,
-      "grade": "D",
-      "fails": 3,
-      "passes": 3,
-      "top_issue": "Heading Hierarchy",
-      "error_code": null,
-      "scanned_at": 1795455212948
+      "scanned_at": 1796063715770
     },
     {
       "domain": "nocibe.fr",
@@ -257,7 +246,7 @@
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455219001
+      "scanned_at": 1796063710268
     },
     {
       "domain": "hawkersco.com",
@@ -268,7 +257,7 @@
       "passes": 4,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455227671
+      "scanned_at": 1796063714364
     },
     {
       "domain": "bottegaverde.it",
@@ -279,18 +268,7 @@
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455227170
-    },
-    {
-      "domain": "charlottetilbury.com",
-      "status": "ok",
-      "score": 38,
-      "grade": "F",
-      "fails": 5,
-      "passes": 3,
-      "top_issue": "Heading Hierarchy",
-      "error_code": null,
-      "scanned_at": 1795455233600
+      "scanned_at": 1796063713979
     },
     {
       "domain": "bergfreunde.de",
@@ -301,40 +279,29 @@
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455214499
+      "scanned_at": 1796063708309
     },
     {
-      "domain": "sarenza.com",
+      "domain": "charlottetilbury.com",
       "status": "ok",
-      "score": 30,
+      "score": 33,
       "grade": "F",
-      "fails": 7,
+      "fails": 6,
+      "passes": 3,
+      "top_issue": "Heading Hierarchy",
+      "error_code": null,
+      "scanned_at": 1796063717559
+    },
+    {
+      "domain": "cultbeauty.co.uk",
+      "status": "ok",
+      "score": 25,
+      "grade": "F",
+      "fails": 9,
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455216430
-    },
-    {
-      "domain": "laredoute.fr",
-      "status": "ok",
-      "score": 29,
-      "grade": "F",
-      "fails": 10,
-      "passes": 4,
-      "top_issue": "Alt Text",
-      "error_code": null,
-      "scanned_at": 1795455216379
-    },
-    {
-      "domain": "maisonsdumonde.com",
-      "status": "ok",
-      "score": 29,
-      "grade": "F",
-      "fails": 5,
-      "passes": 2,
-      "top_issue": "Alt Text",
-      "error_code": null,
-      "scanned_at": 1795455219012
+      "scanned_at": 1796063717206
     },
     {
       "domain": "bonprix.de",
@@ -345,7 +312,7 @@
       "passes": 4,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455208580
+      "scanned_at": 1796063705744
     },
     {
       "domain": "boohoo.com",
@@ -356,7 +323,7 @@
       "passes": 2,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455233603
+      "scanned_at": 1796063717899
     },
     {
       "domain": "modivo.pl",
@@ -367,40 +334,7 @@
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455229659
-    },
-    {
-      "domain": "cultbeauty.co.uk",
-      "status": "ok",
-      "score": 18,
-      "grade": "F",
-      "fails": 14,
-      "passes": 3,
-      "top_issue": "Link Text",
-      "error_code": null,
-      "scanned_at": 1795455232502
-    },
-    {
-      "domain": "sezane.com",
-      "status": "ok",
-      "score": 18,
-      "grade": "F",
-      "fails": 14,
-      "passes": 3,
-      "top_issue": "Link Text",
-      "error_code": null,
-      "scanned_at": 1795455218170
-    },
-    {
-      "domain": "notino.de",
-      "status": "ok",
-      "score": 17,
-      "grade": "F",
-      "fails": 10,
-      "passes": 2,
-      "top_issue": "Link Text",
-      "error_code": null,
-      "scanned_at": 1795455208575
+      "scanned_at": 1796063715571
     },
     {
       "domain": "eobuwie.pl",
@@ -411,18 +345,7 @@
       "passes": 3,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455229779
-    },
-    {
-      "domain": "naturitas.es",
-      "status": "ok",
-      "score": 12,
-      "grade": "F",
-      "fails": 15,
-      "passes": 2,
-      "top_issue": "Link Text",
-      "error_code": null,
-      "scanned_at": 1795455227567
+      "scanned_at": 1796063715604
     },
     {
       "domain": "tchibo.de",
@@ -433,7 +356,7 @@
       "passes": 2,
       "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455208580
+      "scanned_at": 1796063705744
     },
     {
       "domain": "mytoys.de",
@@ -444,29 +367,7 @@
       "passes": 2,
       "top_issue": "Alt Text",
       "error_code": null,
-      "scanned_at": 1795455215392
-    },
-    {
-      "domain": "fonq.nl",
-      "status": "ok",
-      "score": 9,
-      "grade": "F",
-      "fails": 10,
-      "passes": 1,
-      "top_issue": "Link Text",
-      "error_code": null,
-      "scanned_at": 1795455224919
-    },
-    {
-      "domain": "reuter.de",
-      "status": "ok",
-      "score": 8,
-      "grade": "F",
-      "fails": 24,
-      "passes": 2,
-      "top_issue": "Alt Text",
-      "error_code": null,
-      "scanned_at": 1795455210783
+      "scanned_at": 1796063708426
     },
     {
       "domain": "scalperscompany.com",
@@ -477,7 +378,7 @@
       "passes": 1,
       "top_issue": "Alt Text",
       "error_code": null,
-      "scanned_at": 1795455227767
+      "scanned_at": 1796063714921
     },
     {
       "domain": "omoda.nl",
@@ -488,18 +389,18 @@
       "passes": 2,
       "top_issue": "Alt Text",
       "error_code": null,
-      "scanned_at": 1795455224098
+      "scanned_at": 1796063711713
     },
     {
-      "domain": "flaconi.de",
+      "domain": "naturitas.es",
       "status": "ok",
-      "score": 5,
+      "score": 6,
       "grade": "F",
-      "fails": 36,
-      "passes": 2,
-      "top_issue": "Alt Text",
+      "fails": 16,
+      "passes": 1,
+      "top_issue": "Link Text",
       "error_code": null,
-      "scanned_at": 1795455208579
+      "scanned_at": 1796063714201
     },
     {
       "domain": "alltricks.fr",
@@ -510,7 +411,18 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455220461
+      "scanned_at": 1796063710877
+    },
+    {
+      "domain": "avocadostore.de",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063707707
     },
     {
       "domain": "babyshop.com",
@@ -521,7 +433,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455231509
+      "scanned_at": 1796063716600
     },
     {
       "domain": "cdiscount.com",
@@ -532,10 +444,10 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455223644
+      "scanned_at": 1796063711003
     },
     {
-      "domain": "eataly.com",
+      "domain": "flaconi.de",
       "status": "error",
       "score": null,
       "grade": "—",
@@ -543,7 +455,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455227152
+      "scanned_at": 1796063705743
     },
     {
       "domain": "fnac.com",
@@ -554,7 +466,18 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455234134
+      "scanned_at": 1796063718302
+    },
+    {
+      "domain": "fonq.nl",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063711959
     },
     {
       "domain": "hema.nl",
@@ -565,7 +488,18 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455224719
+      "scanned_at": 1796063711868
+    },
+    {
+      "domain": "laredoute.fr",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063709901
     },
     {
       "domain": "luisaviaroma.com",
@@ -576,7 +510,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455226456
+      "scanned_at": 1796063713648
     },
     {
       "domain": "made-in-design.com",
@@ -587,7 +521,18 @@
       "passes": null,
       "top_issue": null,
       "error_code": "network",
-      "scanned_at": 1795455219692
+      "scanned_at": 1796063710874
+    },
+    {
+      "domain": "maisonsdumonde.com",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063710434
     },
     {
       "domain": "nelly.com",
@@ -598,7 +543,18 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455230821
+      "scanned_at": 1796063716272
+    },
+    {
+      "domain": "notino.de",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063705739
     },
     {
       "domain": "perfumeriasprimor.com",
@@ -609,7 +565,51 @@
       "passes": null,
       "top_issue": null,
       "error_code": "dns",
-      "scanned_at": 1795455228939
+      "scanned_at": 1796063715408
+    },
+    {
+      "domain": "reuter.de",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063706534
+    },
+    {
+      "domain": "sarenza.com",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063709911
+    },
+    {
+      "domain": "sezane.com",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "blocked_403",
+      "scanned_at": 1796063710209
+    },
+    {
+      "domain": "smallable.com",
+      "status": "error",
+      "score": null,
+      "grade": "—",
+      "fails": null,
+      "passes": null,
+      "top_issue": null,
+      "error_code": "fetch",
+      "scanned_at": 1796063710542
     },
     {
       "domain": "wehkamp.nl",
@@ -620,7 +620,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455223716
+      "scanned_at": 1796063711480
     },
     {
       "domain": "x-kom.pl",
@@ -631,7 +631,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1795455230241
+      "scanned_at": 1796063716083
     }
   ]
 }
